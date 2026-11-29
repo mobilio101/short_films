@@ -11,6 +11,9 @@ Korean, and share results as images or playable videos, never localhost links.
 | **SMIRKMAN** (3D world, 2D characters) | English | `SMIRKMAN.md` | `channels/smirkman/BACKLOG.md` |
 | **한걸음** (self-improvement) | Korean | `HANGEOLEUM.md` | `channels/hangeoleum/BACKLOG.md` |
 
+Camera, shots, cuts and story shape for every film and ad: the `cinematic` skill
+(`.claude/skills/cinematic/SKILL.md`, approved 2026-11-29).
+
 YouTube settings (descriptions, keywords, title and tag rules) for all four: `channels/channels.json`.
 Brand files: `brand/`.
 
