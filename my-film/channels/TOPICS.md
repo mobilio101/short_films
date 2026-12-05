@@ -16,3 +16,7 @@ one line.
 | Acoustic Kitty (the CIA spy cat, 1960s) | SMIRKMAN | in production | `acoustic-kitty` |
 | Operation Mincemeat (the corpse that fooled Hitler, 1943; angle: the real man behind "Major Martin") | Inkredible + 역사 한 방울 | claimed, planning | `mincemeat` |
 | Implementation intentions: plan when and where to exercise (Milne, Orbell & Sheeran 2002), "언제, 어디서, 정해." | 한걸음 | in production | `when-where` |
+| The Dancing Plague (Strasbourg, 1518; angle: the day counter and the council's odd cure) | Inkredible | claimed, planning | `dancing-plague` |
+| Battle of Myeongnyang (Admiral Yi Sun-sin, 1597; angle: the night before, "I still have twelve ships") | 역사 한 방울 + Inkredible (Korean first; English may follow) | claimed, planning | `myeongnyang` |
+| The Window Tax (England, 1696-1851, bricked-up windows) | SMIRKMAN | claimed, planning | `window-tax` |
+| 딱 5분만: why we procrastinate (Sirois & Pychyl 2013) | 한걸음 | claimed, planning | `five-minutes` |
