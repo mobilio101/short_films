@@ -120,9 +120,9 @@ to a drum being struck (the band) with speed lines.
 | 17 | "But we do know the worst way to stop a dance. Hire a band." | Hard cut to the band, striking one loud chord; mascot facepalms. |
 | 18 | (end card) | Big white letters HIRE A BAND. with red wavy underline drawing in; the mascot does one dance step, freezes; loops back to the hook. |
 
-Real photo: optional, a public-domain image of the 1564 Pieter Brueghel the Younger engraving or
-drawing of dancing pilgrims (Hendrik Hondius after Pieter Bruegel the Elder), only if its licence is
-confirmed on its own page and recorded in `public/photos/CREDITS.md`. Otherwise none.
+Real photo: optional, one public-domain old print of dancing pilgrims (Bruegel's drawing of the
+dancers at Molenbeek, or a print after it), only if its date, licence and source are checked on its own
+page and recorded in `public/photos/CREDITS.md`. Otherwise none.
 
 New sounds to generate in code: a tapping-feet loop (cobbles), a simple pipe-and-drum tune (oscillator
 fife + noise drum, tempo slightly wrong), hammer knocks, a rubber-stamp thud, crowd murmur. Existing:
