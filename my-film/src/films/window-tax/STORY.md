@@ -46,7 +46,7 @@ are a dramatised example of what the rules allowed, not a recorded event. Thresh
 History.com and Parliament pages were blocked by the cloud network, so they come from search
 summaries. Every fact in the script is supported by Wikipedia plus at least one other source's summary.
 
-## Script (about 180 words, about 56 s at Brian's pace)
+## Script (171 words, about 53–56 s at Brian's pace)
 What would you do if England taxed your windows?
 In sixteen ninety-six, it did. Every house paid a fee. More than ten windows? You paid extra.
 And the taxman never had to knock. He just stood in the street, and counted.
