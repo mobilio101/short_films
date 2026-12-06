@@ -20,6 +20,7 @@ Update this when a film starts, changes stage or is published. Stages: 기획 �
 | 역사 한 방울 | 명량 (Battle of Myeongnyang, 한국어) | `src/films/myeongnyang` | 제작 시작 (대본 승인 대기) | 아직 없음 |
 | SMIRKMAN | The Window Tax | `src/films/window-tax` | 제작 시작 (대본 승인 대기) | 아직 없음 |
 | 한걸음 | 딱 5분만. | `src/films/five-minutes` | 제작 시작 (대본 승인 대기) | 아직 없음 |
+| 한걸음 | 월요일 말고, 오늘. | `src/films/fresh-start` | 기획 (주제 선택됨, 제작 세션 시작 전) | 아직 없음 |
 
 ## Channels
 | Channel | YouTube channel created? | Brand files |

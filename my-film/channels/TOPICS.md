@@ -20,3 +20,4 @@ one line.
 | Battle of Myeongnyang (Admiral Yi Sun-sin, 1597; angle: the night before, "I still have twelve ships") | 역사 한 방울 + Inkredible (Korean first; English may follow) | claimed, planning | `myeongnyang` |
 | The Window Tax (England, 1696-1851, bricked-up windows) | SMIRKMAN | claimed, planning | `window-tax` |
 | 딱 5분만: why we procrastinate (Sirois & Pychyl 2013) | 한걸음 | claimed, planning | `five-minutes` |
+| Fresh start effect: why diets start on Monday (Dai, Milkman & Riis 2014), "월요일 말고, 오늘." | 한걸음 | claimed, planning | `fresh-start` |
