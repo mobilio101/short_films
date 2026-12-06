@@ -121,6 +121,7 @@ Changes from the first draft (fact accuracy, made before recording):
 4. **Fast intro**: three cuts in the first 2.1 s (0.6 s, 0.8 s, 0.7 s: sails, face, brush), all pushing in.
 5. **Hook as a question**: "…그 전날 이순신은 장수들에게 무슨 말을 했을까요?"
 
-## Title and upload ideas (to confirm later)
-- 제목 후보: "명량 전날 밤, 이순신이 꾼 꿈" / "이순신이 싸움 전날 밤 남긴 말" / "열두 척으로 싸우기 전날 밤"
-- No render order until the stills are approved; full render happens on the laptop only.
+## Upload
+- Stills approved by the user (2026-12-06). Title: **명량 전날, 이순신이 꾼 꿈** (first candidate; the user said "go"
+  without picking one). Upload info: `upload.json`; captions: `captions.ko.srt`; render order: `queue/myeongnyang.json`.
+- Full render happens on the laptop only.
