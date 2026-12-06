@@ -28,6 +28,7 @@ import { DragonJarKo, DRAGON_JAR_KO_DURATION } from "./films/dragon-jar-ko/Drago
 import { TestHangeoleum, TEST_HANGEOLEUM_DURATION } from "./films/test-hangeoleum/TestHangeoleum";
 import { WhenWhere, WHEN_WHERE_DURATION } from "./films/when-where/WhenWhere";
 import { Mincemeat, MINCEMEAT_DURATION } from "./films/mincemeat/Mincemeat";
+import { DancingPlague, DANCING_PLAGUE_DURATION } from "./films/dancing-plague/DancingPlague";
 
 const common = { durationInFrames: TEST_DURATION, fps: FPS, width: W, height: H };
 
@@ -39,6 +40,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="DazzleShips" component={DazzleShips} durationInFrames={DAZZLE_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DragonJarKo" component={DragonJarKo} durationInFrames={DRAGON_JAR_KO_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Mincemeat" component={Mincemeat} durationInFrames={MINCEMEAT_DURATION} fps={FPS} width={1080} height={1920} />
+      <Composition id="DancingPlague" component={DancingPlague} durationInFrames={DANCING_PLAGUE_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Apollo13" component={Apollo13} durationInFrames={APOLLO13_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Garbo" component={Garbo} durationInFrames={GARBO_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DragonJar" component={DragonJar} durationInFrames={DRAGON_JAR_DURATION} fps={FPS} width={1080} height={1920} />

@@ -1,4 +1,4 @@
-# THE DANCING PLAGUE (Strasbourg, 1518): Short plan (English, draft, not animated yet)
+# THE DANCING PLAGUE (Strasbourg, 1518): Short plan (English, animated; stills waiting for approval)
 
 - Channel: Inkredible (English). Topic claimed in `channels/TOPICS.md` (Inkredible line).
 - Format: YouTube Short, 1080×1920, 30 fps, 60 seconds (1800 frames)
@@ -92,6 +92,8 @@ the hook ("Hire a band"), so the Short loops back to the question.
 Top left, climbing: DAY 1 → DAY 4 → DAY 7 (one per beat) → spins fast through the August montage →
 stops on "SEPTEMBER" when it stops. Story count pops: "34" dancers on "three dozen"; "50? 400?" with the
 question marks wobbling on "dozens, maybe hundreds".
+(Changed in production: the count label is **30+ DANCERS**, not "34", because the sources say only
+"more than thirty".)
 
 ## Shot plan (re-timed to the voice when recorded)
 
@@ -136,6 +138,23 @@ whoosh, pop, impact, step, roomtone, heartbeat.
   over 60 s (up to about 1.15). The voice is made in this session (the key is injected by the network
   proxy); nothing for the user to do.
 - Word timings from the voice file; `words.ts` and `cue("phrase")` as in `ghost-army`.
+
+## Production notes (6 Dec 2026)
+
+- Voice made: ElevenLabs Brian, `eleven_v3`, stability 0.5, script exactly as above with tags
+  `[curious] [whispers] [dramatic] [deadpan] [excited] [serious] [mysterious] [playful]`. Raw 70.3 s;
+  `scripts/fit-voice.py raw align dancing-plague 58.3 0.35` trimmed 2.6 s of pauses and sped it up
+  1.16× (pitch kept). Speech ends at 58.4 s; end card runs to 60 s. Peak -1.2 dB.
+- Film: `DancingPlague.tsx` (composition `DancingPlague`, 1800 frames). 26 shots cut on the word
+  timings; the hook is four cuts under one second each (feet, face, drum, mascot) before "Strasbourg".
+  Extra splits against the plan to keep shots under 4 s: "No music. She doesn't stop." (feet close-up),
+  "Their diagnosis?", "More dancing." (mascot), "It only gets worse." (crowd) and "in red shoes" (close-up).
+- Film-only sounds, made in code by `make-sounds.mjs` in this folder (shared `scripts/` untouched):
+  `dp-band` (fife and drum, tempo slightly wrong), `dp-chord` (the final blast), `dp-feet` (tapping
+  on cobbles), `dp-crowd` (murmur). Run `node src/films/dancing-plague/make-sounds.mjs` from `my-film/`.
+  Existing library sounds used: whoosh, pop, impact, step, creak, slam, clang, coins, rumble, heartbeat,
+  stamp, puff, gong, shimmer, boing, tick, type, roomtone.
+- No real photo used.
 
 ## Must-haves check (CLAUDE.md)
 
