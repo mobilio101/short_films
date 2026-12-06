@@ -1,4 +1,4 @@
-# The Window Tax: built, stills waiting for approval
+# The Window Tax: stills approved (6 Dec 2026), render order queued
 
 **Channel:** SMIRKMAN (rules in `SMIRKMAN.md`). **Language:** English. **Voice:** ElevenLabs Brian.
 **Length:** about 55–60 s. **Topic claimed in:** `channels/TOPICS.md`. **Folder:** `src/films/window-tax/`.
@@ -152,3 +152,11 @@ The user said to go ahead without waiting for "go" (approval happens at the stil
 - **Must-haves:** 1 own research and scenes; 2 claimed in TOPICS.md; 3 mute test: Smirkman's face,
   shades gag, ink-outlined 3D street; 4 three cuts under 1 s in the first 2.3 s, all pushing in; 5 the
   hook is a question.
+
+## Upload info (stills approved by the user, 6 Dec 2026)
+- **Render order:** `queue/window-tax.json` (copy of `upload.json`): composition `WindowTax`, channel
+  `smirkman`, 59 s. The laptop robot renders it once 총괄 merges this branch into `main`.
+- **Title (47 chars):** The Tax That Made People Brick Up Their Windows (says "people", not "every bricked
+  window", matching the script). Description, tags and privacy (private) in `upload.json`.
+- **Captions:** `captions.en.srt`.
+- Re-check the YouTube search for the topic before publishing.
