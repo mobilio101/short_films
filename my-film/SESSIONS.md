@@ -21,6 +21,9 @@ Call `create_session` with **`source_url: "https://github.com/mobilio101/short_f
 Never leave `source_url` out. After creating it, check with `get_session` that `session_context.sources`
 lists the repository; if not, archive it and create it again.
 
+## Approval rule (user decision, 6 Dec 2026)
+Film sessions do **not** wait for "go" after writing `STORY.md`. They go straight on to voice, animation and stills, and the user approves at the **stills** stage (the script is judged together with the video). Reason: sessions cannot receive an approval relayed by 총괄, so waiting for "go" stalled every film.
+
 ## Hand-over rules
 - Planning sessions only edit their channel's `BACKLOG.md` and, when the user picks a topic,
   `channels/TOPICS.md` (branch `plan/<channel>`). Before proposing, read `TOPICS.md` and the other
@@ -40,7 +43,7 @@ lists the repository; if not, archive it and create it again.
 
 **제작 · <영상>**
 > 너는 <채널>의 "<주제>" 제작 세션이야. my-film/CLAUDE.md와 <규칙 파일>을 읽고, 규칙대로 STORY.md(사실과
-> 출처, 대본, 장면 목록)부터 써서 보여준 다음 내 "go"를 기다려. 브랜치는 film/<이름>.
+> 출처, 대본, 장면 목록)부터 쓴 다음 "go"를 기다리지 말고 바로 목소리, 애니메이션, 스틸 순서로 제작해서 스틸을 보여줘. 승인은 스틸 단계에서 받아. 브랜치는 film/<이름>.
 
 **자동화**
 > 너는 자동화 세션이야. my-film/CLAUDE.md와 AUTOMATION.md를 읽고 노트북 렌더·업로드 로봇을 만들자.
