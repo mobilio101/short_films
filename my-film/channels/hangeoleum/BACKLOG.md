@@ -15,6 +15,13 @@ Planning sessions add ideas here with sources; the user picks. Format per idea:
   Fits the core theme (미루기) and the example title in the rulebook. Sources:
   https://eprints.whiterose.ac.uk/91793/ (Sirois & Pychyl 2013, Social and Personality Psychology
   Compass 7(2):115-127); https://www.bu.edu/cas/files/2020/08/Why-you-procrastinate-PDF.pdf
+- **월요일 말고, 오늘.** (picked by the user 6 Dec 2026, folder `fresh-start`, claimed in TOPICS.md): "왜 다이어트는 늘 월요일부터일까?" Google searches for "diet", gym visits
+  and goal sign-ups all jump after a new week, month, year or birthday: a fresh date makes us feel cut
+  off from past failures. The shadow loves that ("월요일부터 하자"), so the hero makes today the fresh
+  start. Topic: starting. A Korean search found no Short on this angle. Sources:
+  https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
+  (Dai, Milkman & Riis 2014, Management Science 60(10):2563-2582);
+  https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/
 
 ## Ideas
 Added 17 Nov 2026 by the 한걸음 planning session. Checked against `channels/TOPICS.md` and the other
@@ -44,13 +51,6 @@ be our own story (split screen 게으른 나 / 한걸음 나), never a "study sa
 Added 6 Dec 2026 by the 한걸음 planning session. Checked against `channels/TOPICS.md` (no overlap) and
 the other ideas here: each one is a different struggle from the films already made or claimed.
 
-- **월요일 말고, 오늘.**: "왜 다이어트는 늘 월요일부터일까?" Google searches for "diet", gym visits
-  and goal sign-ups all jump after a new week, month, year or birthday: a fresh date makes us feel cut
-  off from past failures. The shadow loves that ("월요일부터 하자"), so the hero makes today the fresh
-  start. Topic: starting. A Korean search found no Short on this angle. Sources:
-  https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
-  (Dai, Milkman & Riis 2014, Management Science 60(10):2563-2582);
-  https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/
 - **좋아하는 건 운동할 때만.**: "하기 싫은 일을 하고 싶게 만들 수 있을까?" In a nine-week study of
   226 gym members, people who could only hear a gripping audiobook at the gym went more often, and
   61% later chose to pay for that rule. The shadow holds the headphones hostage on the couch; the
