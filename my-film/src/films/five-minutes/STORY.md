@@ -1,7 +1,14 @@
 # 딱 5분만. (한걸음)
 
 - Channel: 한걸음 (rules in `HANGEOLEUM.md`; format reference `src/films/test-hangeoleum/`, approved film `src/films/when-where/`).
-- Folder `src/films/five-minutes`, branch `film/five-minutes`. Stage: 대본 승인 대기 (waiting for "go").
+- Folder `src/films/five-minutes`, branch `film/five-minutes`. Stage: 사진(스틸) 승인 대기. The user chose to skip the
+  "go" wait (6 Dec 2026): voice, `words.ts`, animation `FiveMinutes.tsx` and composition `FiveMinutes` (1560 frames, 52 s)
+  are done; approval happens at the stills.
+- Voice made: ElevenLabs Brian, `eleven_multilingual_v2`, speed 0.92, stability 0.5, one clip per line in
+  `public/voice/five-minutes/line1-9.mp3`; word timings in `words.ts`. "5분" is read as "오 분" (written that way in
+  the voice text so it is never misread) and shown as "5분" in captions. Captions: `captions.ko.srt`.
+- Film sounds: shared ones from `scripts/make-sfx.mjs` plus this film's own (rain, bird, timer crank, timer tick,
+  timer ring, drawer, thud) made in code by `make-sounds.py` into `public/sfx/five-minutes/`.
 - Struggle: putting things off (미루기). One small step: open the file for five minutes, nothing more.
 - Length goal: about 50 s (1080×1920, 30 fps). Voice: ElevenLabs Brian, `eleven_multilingual_v2`, the same calm
   settings as `when-where` (speed 0.92, stability 0.5), to be confirmed with the user after "go".
@@ -88,7 +95,7 @@ window; later the morning window light. The hero is at a desk, the shadow stands
 6. **The heavier morning** (line 6): bottom panel fills the screen. The desk is spotless, but the drawer
    creaks open and the scribble ball floats out, now twice the size, hanging over the morning hero.
    Eyebrows sink. Quiet: rain has stopped, a bird outside, the clock ticks.
-7. **Five minutes** (line 7): close-up. The hero takes a round kitchen timer from the shelf and winds it
+7. **Five minutes** (line 7): close-up. The hero takes a round kitchen timer from the desk (it has sat there all film, unused) and winds it
    to 5 (crank sound). He opens the laptop. The shadow, behind, tilts his head: "5분…만…?" and his slit
    eyes narrow, unsure.
 8. **The first line** (line 8): typing. The scribble ball starts to unwind: a loose end of the line
@@ -101,6 +108,8 @@ window; later the morning window light. The hero is at a desk, the shadow stands
 
 New props for this film: laptop with an empty document, the scribble ball (noise-jittered tangle),
 desk drawer, duster, spray bottle, pen holder, wall clock, balance scale, kitchen timer, rainy window.
+Change while animating: the timer sits on the desk from the start (no shelf), so it is in view the whole time;
+on the scale, 게으른 나 stands between the post and the 지금 기분 pan so the labels stay clear.
 
 ## Mute test
 Amber hero, black shadow with violet outline, dark room with one warm light, split screen: clearly

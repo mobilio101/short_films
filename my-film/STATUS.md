@@ -19,7 +19,7 @@ Update this when a film starts, changes stage or is published. Stages: 기획 �
 | Inkredible | The Dancing Plague (1518) | `src/films/dancing-plague` | 제작 시작 (대본 승인 대기) | 아직 없음 |
 | 역사 한 방울 | 명량 (Battle of Myeongnyang, 한국어) | `src/films/myeongnyang` | 제작 시작 (대본 승인 대기) | 아직 없음 |
 | SMIRKMAN | The Window Tax | `src/films/window-tax` | 제작 시작 (대본 승인 대기) | 아직 없음 |
-| 한걸음 | 딱 5분만. | `src/films/five-minutes` | 제작 시작 (대본 승인 대기) | 아직 없음 |
+| 한걸음 | 딱 5분만. | `src/films/five-minutes` | 사진 승인 대기 (목소리·애니메이션 완료, 컴포지션 FiveMinutes 52초) | 아직 없음 |
 
 ## Channels
 | Channel | YouTube channel created? | Brand files |
