@@ -1,0 +1,17 @@
+{
+  "film": "myeongnyang",
+  "composition": "Myeongnyang",
+  "channel": "drop",
+  "title": "명량 전날, 이순신이 꾼 꿈",
+  "renderedAt": "2026-12-06T12:47:40.636Z",
+  "file": "C:\\Claude\\short_films\\my-film\\out\\robot\\myeongnyang.mp4",
+  "renderSeconds": 223,
+  "durationSeconds": 60.01,
+  "loudnessLUFS": -15.58,
+  "drive": {
+    "status": "error, will retry",
+    "error": "Google sign-in error 400: Bad Request",
+    "at": "2026-12-06T12:47:40.951Z"
+  },
+  "upload": "waiting for channel"
+}
