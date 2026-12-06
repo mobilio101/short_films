@@ -1,0 +1,28 @@
+{
+  "film": "myeongnyang",
+  "composition": "Myeongnyang",
+  "channel": "drop",
+  "durationSeconds": 60,
+  "title": "명량 전날, 이순신이 꾼 꿈",
+  "description": "이순신은 명량 싸움 전날 장수들에게 무슨 말을 했을까요?\n1597년, 감옥에서 풀려나 어머니를 잃은 이순신에게 남은 배는 열두 척뿐이었습니다. 싸움 전날 그는 장수들에게 \"죽고자 하면 살고, 살고자 하면 죽는다\"고 말했고, 그날 밤 일기에는 신령한 사람이 이기는 법과 지는 법을 일러 준 꿈을 적었습니다. 다음 날, 백삼십여 척의 적선은 울돌목에서 물러났습니다.\n\n참고 자료: 『난중일기』 정유년 9월 15일·16일 (아틀라스뉴스, 정책브리핑 인용); 한국민족문화대백과사전 '명량대첩'; Wikipedia 'Battle of Myeongnyang'; 주간경향 (이충무공전서 행록)\n\n#역사 #쇼츠 #실화",
+  "tags": [
+    "역사",
+    "역사 쇼츠",
+    "실화",
+    "세계사",
+    "역사 이야기",
+    "역사 상식",
+    "역사 한 방울",
+    "이순신",
+    "명량해전",
+    "난중일기",
+    "필사즉생",
+    "울돌목"
+  ],
+  "category": "Education",
+  "language": "ko",
+  "madeForKids": false,
+  "captions": "my-film/src/films/myeongnyang/captions.ko.srt",
+  "privacy": "private",
+  "publishAt": null
+}

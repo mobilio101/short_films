@@ -31,6 +31,7 @@ import { FiveMinutes, FIVE_MINUTES_DURATION } from "./films/five-minutes/FiveMin
 import { Mincemeat, MINCEMEAT_DURATION } from "./films/mincemeat/Mincemeat";
 import { WindowTax, WINDOW_TAX_DURATION } from "./films/window-tax/WindowTax";
 import { DancingPlague, DANCING_PLAGUE_DURATION } from "./films/dancing-plague/DancingPlague";
+import { Myeongnyang, MYEONGNYANG_DURATION } from "./films/myeongnyang/Myeongnyang";
 
 const common = { durationInFrames: TEST_DURATION, fps: FPS, width: W, height: H };
 
@@ -41,6 +42,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="WindowTax" component={WindowTax} durationInFrames={WINDOW_TAX_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="AcousticKitty" component={AcousticKitty} durationInFrames={ACOUSTIC_KITTY_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DazzleShips" component={DazzleShips} durationInFrames={DAZZLE_DURATION} fps={FPS} width={1080} height={1920} />
+      <Composition id="Myeongnyang" component={Myeongnyang} durationInFrames={MYEONGNYANG_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DragonJarKo" component={DragonJarKo} durationInFrames={DRAGON_JAR_KO_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Mincemeat" component={Mincemeat} durationInFrames={MINCEMEAT_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DancingPlague" component={DancingPlague} durationInFrames={DANCING_PLAGUE_DURATION} fps={FPS} width={1080} height={1920} />
