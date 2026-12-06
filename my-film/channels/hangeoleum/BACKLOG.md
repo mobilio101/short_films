@@ -10,6 +10,11 @@ Planning sessions add ideas here with sources; the user picks. Format per idea:
   favourite word "나중에". (Don't quote a percentage until checked in the full paper.) Sources:
   https://doi.org/10.1348/135910702169420 (Milne, Orbell & Sheeran 2002, British Journal of Health
   Psychology 7(2):163-184); https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions
+- **딱 5분만.** (claimed 6 Dec 2026, folder `five-minutes`, film session started): "할 일 앞에서 왜 갑자기 청소가 하고 싶어질까?" Putting off is about escaping a bad
+  feeling now, not about time; the shadow offers relief, the hero opens the file for five minutes.
+  Fits the core theme (미루기) and the example title in the rulebook. Sources:
+  https://eprints.whiterose.ac.uk/91793/ (Sirois & Pychyl 2013, Social and Personality Psychology
+  Compass 7(2):115-127); https://www.bu.edu/cas/files/2020/08/Why-you-procrastinate-PDF.pdf
 
 ## Ideas
 Added 17 Nov 2026 by the 한걸음 planning session. Checked against `channels/TOPICS.md` and the other
@@ -18,11 +23,6 @@ no Korean Short with the same story angle, but these are common self-help subjec
 be our own story (split screen 게으른 나 / 한걸음 나), never a "study says" lecture. Format test approved
 17 Nov 2026.
 
-- **딱 5분만.**: "할 일 앞에서 왜 갑자기 청소가 하고 싶어질까?" Putting off is about escaping a bad
-  feeling now, not about time; the shadow offers relief, the hero opens the file for five minutes.
-  Fits the core theme (미루기) and the example title in the rulebook. Sources:
-  https://eprints.whiterose.ac.uk/91793/ (Sirois & Pychyl 2013, Social and Personality Psychology
-  Compass 7(2):115-127); https://www.bu.edu/cas/files/2020/08/Why-you-procrastinate-PDF.pdf
 - **폰은 다른 방에.**: "폰을 엎어 놓기만 해도 괜찮을까?" In experiments with about 800 people, a
   phone on the desk, even switched off, lowered test scores; a phone in another room did not. The
   shadow lives inside the phone glow; the hero carries it out of the room. Sources:
@@ -40,5 +40,42 @@ be our own story (split screen 게으른 나 / 한걸음 나), never a "study sa
   no health claims. Sources: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00611/text
   (Kroese et al. 2014, Frontiers in Psychology 5:611);
   https://research-portal.uu.nl/en/publications/bedtime-procrastination-introducing-a-new-area-of-procrastination/
+
+Added 6 Dec 2026 by the 한걸음 planning session. Checked against `channels/TOPICS.md` (no overlap) and
+the other ideas here: each one is a different struggle from the films already made or claimed.
+
+- **월요일 말고, 오늘.**: "왜 다이어트는 늘 월요일부터일까?" Google searches for "diet", gym visits
+  and goal sign-ups all jump after a new week, month, year or birthday: a fresh date makes us feel cut
+  off from past failures. The shadow loves that ("월요일부터 하자"), so the hero makes today the fresh
+  start. Topic: starting. A Korean search found no Short on this angle. Sources:
+  https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
+  (Dai, Milkman & Riis 2014, Management Science 60(10):2563-2582);
+  https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/
+- **좋아하는 건 운동할 때만.**: "하기 싫은 일을 하고 싶게 만들 수 있을까?" In a nine-week study of
+  226 gym members, people who could only hear a gripping audiobook at the gym went more often, and
+  61% later chose to pay for that rule. The shadow holds the headphones hostage on the couch; the
+  hero takes them to the gym. Topic: exercise. Sources: https://pubmed.ncbi.nlm.nih.gov/25843979/
+  (Milkman, Minson & Volpp 2014, Management Science 60(2):283-299);
+  https://knowledge.wharton.upenn.edu/article/researchers-used-hunger-games-encourage-healthier-choices/
+- **의지 말고 자리.**: "의지력 강한 사람은 유혹을 더 잘 참는 걸까?" 205 adults reported their
+  desires through a week; people with high self-control reported fewer clashes with temptation in the
+  first place, as if they arranged their days to meet less of it. The shadow can't reach a snack that
+  isn't on the desk. Topic: comfort, environment. (Check the full paper before quoting numbers beyond
+  205 people.) Sources: https://pubmed.ncbi.nlm.nih.gov/22149456/ (Hofmann, Baumeister, Förster & Vohs
+  2012, JPSP 102(6):1318-1335); https://www.chicagobooth.edu/review/desire-dilemmas
+- **아무도 안 봐.**: "헬스장 첫날, 다들 나만 보는 것 같다면?" Students made to wear an embarrassing
+  T-shirt into a room guessed about half the people noticed; far fewer did. The shadow is a giant
+  spotlight that follows the hero; it shrinks to a tiny torch. Topic: just showing up, overthinking.
+  Keep it to everyday embarrassment, no social-anxiety claims. The concept is common in Korean
+  self-help posts, so our angle is the gym first day, not the theory. Check the exact numbers in the
+  paper. Sources: https://pubmed.ncbi.nlm.nih.gov/10707330/ (Gilovich, Medvec & Savitsky 2000, JPSP
+  78(2):211-222); https://en.wikipedia.org/wiki/Spotlight_effect
+- **이미 두 칸 찼어.**: "끝이 보이면 왜 더 힘이 날까?" On a coffee card, people bought faster the
+  closer they got to the free coffee, and a 12-stamp card with 2 stamps already filled was finished
+  faster than a plain 10-stamp card (median 10 vs 15 days). The hero draws a habit card and fills the
+  first box today; the shadow's "아직 한참 남았어" stops working. Topic: keeping going. Sources:
+  https://business.columbia.edu/sites/default/files-efs/pubfiles/1200/goalgradient.pdf (Kivetz,
+  Urminsky & Zheng 2006, Journal of Marketing Research 43:39-58);
+  https://www.scientificamerican.com/article/why-feeling-close-to-the-finish-line-makes-you-push-harder/
 
 ## Done
