@@ -1,0 +1,17 @@
+{
+  "film": "dancing-plague",
+  "composition": "DancingPlague",
+  "channel": "inkredible",
+  "title": "Why a City Hired a Band to Stop a Plague",
+  "renderedAt": "2026-12-06T12:26:30.641Z",
+  "file": "C:\\Claude\\short_films\\my-film\\out\\robot\\dancing-plague.mp4",
+  "renderSeconds": 255,
+  "durationSeconds": 60.01,
+  "loudnessLUFS": -16.5,
+  "drive": {
+    "status": "error, will retry",
+    "error": "Google sign-in error 400: Bad Request",
+    "at": "2026-12-06T12:26:31.190Z"
+  },
+  "upload": "waiting for channel"
+}
