@@ -1,0 +1,28 @@
+{
+  "film": "five-minutes",
+  "composition": "FiveMinutes",
+  "channel": "step",
+  "durationSeconds": 52,
+  "title": "딱 5분만. (미루는 습관 고치는 법)",
+  "description": "할 일 앞에서 갑자기 청소부터 하고 싶어진 적 있죠?\n오늘의 한 걸음: 기분이 좋아질 때까지 기다리지 말고, 딱 5분만 파일을 열어 보세요. 다 안 해도 돼요.\n\n심리학자 시로이스와 파이킬은 미루기를, 나중의 목표보다 지금 기분 나아지는 걸 먼저 고르는 것으로 봐요. 그리고 그 대가는 내일의 내가 치르게 되고요. (5분 타이머는 연구 결과가 아니라 오늘 바로 해 볼 수 있는 작은 제안이에요.)\n\n출처: Sirois, F. & Pychyl, T. (2013), \"Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self\", Social and Personality Psychology Compass 7(2):115-127, https://doi.org/10.1111/spc3.12011\n\n#자기계발 #동기부여 #쇼츠",
+  "tags": [
+    "자기계발",
+    "동기부여",
+    "습관",
+    "미루기",
+    "루틴",
+    "갓생",
+    "미루는 습관",
+    "미루는 습관 고치는 법",
+    "5분 규칙",
+    "공부 미루기",
+    "일 미루기"
+  ],
+  "category": "Howto & Style",
+  "language": "ko",
+  "madeForKids": false,
+  "captions": "my-film/src/films/five-minutes/captions.ko.srt",
+  "privacy": "private",
+  "publishAt": null,
+  "note": "Render order for the laptop robot (copy of src/films/five-minutes/upload.json)."
+}

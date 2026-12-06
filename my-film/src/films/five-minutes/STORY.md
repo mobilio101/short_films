@@ -1,7 +1,7 @@
 # 딱 5분만. (한걸음)
 
 - Channel: 한걸음 (rules in `HANGEOLEUM.md`; format reference `src/films/test-hangeoleum/`, approved film `src/films/when-where/`).
-- Folder `src/films/five-minutes`, branch `film/five-minutes`. Stage: 사진(스틸) 승인 대기. The user chose to skip the
+- Folder `src/films/five-minutes`, branch `film/five-minutes`. Stage: 렌더 대기 (stills approved by the user on 6 Dec 2026; upload info `upload.json`, render order `queue/five-minutes.json`). The user chose to skip the
   "go" wait (6 Dec 2026): voice, `words.ts`, animation `FiveMinutes.tsx` and composition `FiveMinutes` (1560 frames, 52 s)
   are done; approval happens at the stills.
 - Voice made: ElevenLabs Brian, `eleven_multilingual_v2`, speed 0.92, stability 0.5, one clip per line in
@@ -122,4 +122,4 @@ chirp, the kitchen-timer crank and ticking, keyboard taps, a gentle timer ring.
 
 ## Title and upload (draft)
 - On screen and video title: **딱 5분만.** + search phrase, e.g. "딱 5분만. (미루는 습관 고치는 법)".
-- Upload info and render order (`queue/five-minutes.json`) written after the stills are approved.
+- Written: `upload.json` and `queue/five-minutes.json` (title "딱 5분만. (미루는 습관 고치는 법)", 52 s, channel `step`, ko).
