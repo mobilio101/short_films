@@ -18,7 +18,7 @@ Update this when a film starts, changes stage or is published. Stages: 기획 �
 | 한걸음 | 언제, 어디서, 정해. | `src/films/when-where` | 렌더 대기 (사진 승인됨, 업로드 정보 upload.json, 주문서 queue/when-where.json) | 아직 없음 |
 | Inkredible | The Dancing Plague (1518) | `src/films/dancing-plague` | 제작 시작 (대본 승인 대기) | 아직 없음 |
 | 역사 한 방울 | 명량 (Battle of Myeongnyang, 한국어) | `src/films/myeongnyang` | 제작 시작 (대본 승인 대기) | 아직 없음 |
-| SMIRKMAN | The Window Tax | `src/films/window-tax` | 제작 시작 (대본 승인 대기) | 아직 없음 |
+| SMIRKMAN | The Window Tax | `src/films/window-tax` | 제작 완료, 스틸 승인 대기 (목소리·장면 완성, 59초) | 아직 없음 |
 | 한걸음 | 딱 5분만. | `src/films/five-minutes` | 제작 시작 (대본 승인 대기) | 아직 없음 |
 
 ## Channels

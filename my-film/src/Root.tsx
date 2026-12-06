@@ -28,6 +28,7 @@ import { DragonJarKo, DRAGON_JAR_KO_DURATION } from "./films/dragon-jar-ko/Drago
 import { TestHangeoleum, TEST_HANGEOLEUM_DURATION } from "./films/test-hangeoleum/TestHangeoleum";
 import { WhenWhere, WHEN_WHERE_DURATION } from "./films/when-where/WhenWhere";
 import { Mincemeat, MINCEMEAT_DURATION } from "./films/mincemeat/Mincemeat";
+import { WindowTax, WINDOW_TAX_DURATION } from "./films/window-tax/WindowTax";
 
 const common = { durationInFrames: TEST_DURATION, fps: FPS, width: W, height: H };
 
@@ -35,6 +36,7 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       {/* New channel (3D world, 2D characters): SMIRKMAN, rules in SMIRKMAN.md */}
+      <Composition id="WindowTax" component={WindowTax} durationInFrames={WINDOW_TAX_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="AcousticKitty" component={AcousticKitty} durationInFrames={ACOUSTIC_KITTY_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DazzleShips" component={DazzleShips} durationInFrames={DAZZLE_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DragonJarKo" component={DragonJarKo} durationInFrames={DRAGON_JAR_KO_DURATION} fps={FPS} width={1080} height={1920} />

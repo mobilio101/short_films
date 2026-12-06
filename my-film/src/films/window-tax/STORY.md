@@ -1,4 +1,4 @@
-# The Window Tax: plan (waiting for "go")
+# The Window Tax: built, stills waiting for approval
 
 **Channel:** SMIRKMAN (rules in `SMIRKMAN.md`). **Language:** English. **Voice:** ElevenLabs Brian.
 **Length:** about 55–60 s. **Topic claimed in:** `channels/TOPICS.md`. **Folder:** `src/films/window-tax/`.
@@ -117,3 +117,38 @@ outlines and 2D characters; the glowing cat eyes. Recognisable without sound or 
 2. Build the sets and characters; send stills of each shot for review (cloud stills only).
 3. After the stills are approved: upload info + render order `queue/window-tax.json`, push, tell 총괄.
    The laptop robot renders the video (never a full render in the cloud).
+
+## Production notes (6 Dec 2026)
+The user said to go ahead without waiting for "go" (approval happens at the stills).
+- **Script:** unchanged (171 words). Emotion tags added for the voice only: `[curious]` on the hook,
+  `[playful]`, `[mischievously]` before the trowel, `[deadpan]` on the last line.
+- **Voice:** ElevenLabs Brian (`nPczCjzI2devNBz1zQrb`, `eleven_v3`, stability 0.5). Raw 68.8 s; pauses
+  over 0.45 s trimmed and sped up 1.17x with `scripts/fit-voice.py`: speech ends at 58.0 s.
+  `public/voice/window-tax.mp3`, word timings in `words.ts`. Composition `WindowTax`, 1770 frames (59 s).
+- **Sets** (`sets.tsx`): a Georgian street with Smirkman's red-brick house (4 bays x 3 floors = 12 sash
+  windows, door in the middle) and six colourful neighbours, painted in code (bricks, cobbles,
+  flagstones, glass, slate); `season` = summer / autumn (orange trees, leaves) / today (yellow road
+  lines, two cars, the bricked windows weathered to the old wall colour). Windows brick up course by
+  course (`fills`). One room inside with three moods: day, one candle (bricked window), firelight
+  (flashback, fireplace, door in the side wall), dusty (one brick missing, a thin sunbeam and dust).
+- **Shots as built** (`WindowTax.tsx`): i1 quill and tally marks (0.6 s) → i2 Smirkman's smirk and
+  glint (0.7 s) → i3 rush down the street (0.9 s) → 2 drift along the street, 1696, a coin over every
+  door, a pile over the 12-window house → 3 the taxman walks in, NO NEED TO KNOCK → 4a camera arcs,
+  *LICK*, windows numbered 1–12 → 4b the bill, **shades fly off and the tricorn jumps**, deadpan,
+  shades drop back with a *clink* → 5a trowel up → 5b/5c hard cuts: bricks, mortar splat → 5d 12 → 9
+  → 6 autumn, the count stops at 9, UNDER 10, LEGAL → 7a two neighbours bricking up → 7b the family by
+  one candle, the cat's glowing eyes on the bricked sill → 8 flashback: the hearth inspector comes in
+  with a lantern, NO! → 9 split screen INSIDE / OUTSIDE → 10a years tick 1700 → 1850, more bricks →
+  10b the doctor, a sick lodger, DARK + STUFFY = SICK → 11 today: pull back from a bricked window,
+  SCRAPPED 1851, Smirkman's closing smirk.
+- **Cast:** Smirkman (teal pinstripe coat, cravat, black tricorn drawn in this folder on top of
+  `hat: "none"`), the taxman (square head, top hat, striped grey coat, ledger and quill), the hearth
+  inspector (square head, beard, lantern), the doctor (square head, magnifying glass), a family and two
+  neighbours (round heads). No shared code changed.
+- **Sound:** library (step, tick, gong, coins, pop, stamp, whoosh, boing, clink, creak, slam, click,
+  shimmer, scribble, roomtone) plus five generated in this folder by `make-sfx.mjs`
+  (`wt_scrape`, `wt_thunk`, `wt_slap`, `wt_fire`, `wt_street`). Mixed peak about -1.9 dB.
+- **Captions:** `captions.en.srt` from the word timings.
+- **Must-haves:** 1 own research and scenes; 2 claimed in TOPICS.md; 3 mute test: Smirkman's face,
+  shades gag, ink-outlined 3D street; 4 three cuts under 1 s in the first 2.3 s, all pushing in; 5 the
+  hook is a question.
