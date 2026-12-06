@@ -21,3 +21,4 @@ one line.
 | The Window Tax (England, 1696-1851, bricked-up windows) | SMIRKMAN | claimed, planning | `window-tax` |
 | 딱 5분만: why we procrastinate (Sirois & Pychyl 2013) | 한걸음 | claimed, planning | `five-minutes` |
 | Hangul made in secret (King Sejong, 1443-1446; angle: Choe Manri's petition and the lost Haerye book found in 1940) | 역사 한 방울 + Inkredible (Korean first) | claimed, planning | `hangul` |
+| Fresh start effect: why diets start on Monday (Dai, Milkman & Riis 2014), "월요일 말고, 오늘." | 한걸음 | claimed, planning | `fresh-start` |
