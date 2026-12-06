@@ -10,7 +10,7 @@ Planning sessions add ideas here with sources; the user picks. Format per idea:
   favourite word "나중에". (Don't quote a percentage until checked in the full paper.) Sources:
   https://doi.org/10.1348/135910702169420 (Milne, Orbell & Sheeran 2002, British Journal of Health
   Psychology 7(2):163-184); https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions
-- **딱 5분만.** (claimed 6 Dec 2026, folder `five-minutes`, film session started): "할 일 앞에서 왜 갑자기 청소가 하고 싶어질까?" Putting off is about escaping a bad
+- **딱 5분만.** (claimed 5 Dec 2026, folder `five-minutes`, film session started): "할 일 앞에서 왜 갑자기 청소가 하고 싶어질까?" Putting off is about escaping a bad
   feeling now, not about time; the shadow offers relief, the hero opens the file for five minutes.
   Fits the core theme (미루기) and the example title in the rulebook. Sources:
   https://eprints.whiterose.ac.uk/91793/ (Sirois & Pychyl 2013, Social and Personality Psychology
