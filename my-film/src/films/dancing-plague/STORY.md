@@ -1,4 +1,4 @@
-# THE DANCING PLAGUE (Strasbourg, 1518): Short plan (English, animated; stills waiting for approval)
+# THE DANCING PLAGUE (Strasbourg, 1518): Short plan (English, stills approved 6 Dec 2026; waiting for the laptop render)
 
 - Channel: Inkredible (English). Topic claimed in `channels/TOPICS.md` (Inkredible line).
 - Format: YouTube Short, 1080×1920, 30 fps, 60 seconds (1800 frames)
@@ -167,5 +167,6 @@ whoosh, pop, impact, step, roomtone, heartbeat.
 
 ## Render
 
-No full render in the cloud. Stills are checked here; after stills are approved the render order
-`queue/dancing-plague.json` is pushed with the upload info and 총괄 is told.
+No full render in the cloud. Stills approved by the user (6 Dec 2026). Upload info: `upload.json`
+(title "Why a City Hired a Band to Stop a Plague", captions `captions.en.srt`); render order
+`queue/dancing-plague.json` pushed with it, and 총괄 told.

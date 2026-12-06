@@ -1,0 +1,28 @@
+{
+  "film": "dancing-plague",
+  "composition": "DancingPlague",
+  "channel": "inkredible",
+  "durationSeconds": 60,
+  "title": "Why a City Hired a Band to Stop a Plague",
+  "description": "In 1518, a whole city tried to cure a dancing epidemic with more dancing.\nIn July 1518, Frau Troffea began dancing in a street in Strasbourg and would not stop. Within days dozens joined her. Doctors blamed \"hot blood\", so the council built a stage and hired musicians. It only got worse, until the council banned music and public dancing and sent the dancers to a shrine of Saint Vitus. Five hundred years later, no one knows why it started.\n\nSources: Wikipedia (Dancing plague of 1518); History.com; The Public Domain Review; National Geographic; Britannica\n\n#history #shorts #truestory",
+  "tags": [
+    "history",
+    "history shorts",
+    "true story",
+    "animated history",
+    "history facts",
+    "inkredible",
+    "dancing plague",
+    "dancing plague 1518",
+    "strasbourg",
+    "mass hysteria",
+    "medieval history"
+  ],
+  "category": "Education",
+  "language": "en",
+  "madeForKids": false,
+  "captions": "my-film/src/films/dancing-plague/captions.en.srt",
+  "privacy": "private",
+  "publishAt": null,
+  "note": "Render order for the laptop robot (copy of src/films/dancing-plague/upload.json)."
+}
