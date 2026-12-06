@@ -25,6 +25,7 @@ import { DragonJar, DRAGON_JAR_DURATION } from "./films/dragon-jar/DragonJar";
 import { Garbo, GARBO_DURATION } from "./films/garbo/Garbo";
 import { Apollo13, APOLLO13_DURATION } from "./films/apollo13/Apollo13";
 import { DragonJarKo, DRAGON_JAR_KO_DURATION } from "./films/dragon-jar-ko/DragonJarKo";
+import { Hangul, HANGUL_DURATION } from "./films/hangul/Hangul";
 import { TestHangeoleum, TEST_HANGEOLEUM_DURATION } from "./films/test-hangeoleum/TestHangeoleum";
 import { WhenWhere, WHEN_WHERE_DURATION } from "./films/when-where/WhenWhere";
 import { Mincemeat, MINCEMEAT_DURATION } from "./films/mincemeat/Mincemeat";
@@ -37,6 +38,7 @@ export const RemotionRoot: React.FC = () => {
       {/* New channel (3D world, 2D characters): SMIRKMAN, rules in SMIRKMAN.md */}
       <Composition id="AcousticKitty" component={AcousticKitty} durationInFrames={ACOUSTIC_KITTY_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DazzleShips" component={DazzleShips} durationInFrames={DAZZLE_DURATION} fps={FPS} width={1080} height={1920} />
+      <Composition id="Hangul" component={Hangul} durationInFrames={HANGUL_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DragonJarKo" component={DragonJarKo} durationInFrames={DRAGON_JAR_KO_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Mincemeat" component={Mincemeat} durationInFrames={MINCEMEAT_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Apollo13" component={Apollo13} durationInFrames={APOLLO13_DURATION} fps={FPS} width={1080} height={1920} />
