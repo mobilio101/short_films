@@ -1,4 +1,4 @@
-# 명량 전날 밤 (THE NIGHT BEFORE MYEONGNYANG), 역사 한 방울
+# 명량 전날 (THE DAY BEFORE MYEONGNYANG), 역사 한 방울
 
 - Channel: 역사 한 방울 (Korean). Written natively in Korean; there is no English version yet. If an
   Inkredible film follows, it gets its own English script and cut. It is never a translation.
@@ -48,24 +48,32 @@ Many "12척 vs 133척 / 13척 vs 133척" videos and the 2014 film 『명량』 (
 avoids the battle-map explainer, the film's look and its lines: our own words, our ink-blot cast and
 the dream as the mystery.
 
-## Voiceover script (Korean, to be recorded; emotion tags added at recording)
+## Voiceover script (as recorded; emotion tags removed)
 
-내일이면 죽을지도 모르는 싸움, 그 전날 밤 장수는 무슨 말을 했을까요? 천오백구십칠년 가을, 이순신에게
+Recorded with ElevenLabs Brian, `eleven_v3`, stability 0.5, with tags [dramatic], [sad], [serious],
+[intense], [whispers], [curious]. Raw 66.4 s, fitted 1.15× (`scripts/fit-voice.py … 57.5 0.45`): speech
+ends at 57.5 s, film 60 s (1800 frames). Voice: `public/voice/myeongnyang.mp3`, timings: `words.ts`.
+
+내일이면 죽을지도 모르는 싸움, 그 전날 이순신은 장수들에게 무슨 말을 했을까요? 천오백구십칠년 가을, 그에게
 남은 배는 열두 척뿐이었습니다. 그해 그는 감옥에 갇혔다 풀려났고, 어머니마저 잃었습니다. 그사이 조선
 수군은 칠천량에서 무너졌죠. 임금은 수군을 버리고 육지에서 싸우라고 했지만, 이순신은 이렇게 답했습니다.
-"신에게는 아직 열두 척의 배가 있습니다." 싸움 전날 밤, 그는 장수들을 불러 모았습니다. "죽고자 하면
+"신에게는 아직 열두 척의 배가 있습니다." 싸움 전날, 그는 장수들을 불러 모았습니다. "죽고자 하면
 살고, 살고자 하면 죽는다." "한 사람이 길목을 지키면 천 명도 두렵게 할 수 있다." 그 길목이 바로
 울돌목이었습니다. 그날 밤 일기에는 꿈 이야기도 남았습니다. 신령한 사람이 나타나 "이렇게 하면 크게
 이기고, 이렇게 하면 진다"고 일러 주었다고요. 다음 날 아침, 백삼십여 척의 적선이 몰려왔습니다. 그리고
-해가 질 무렵, 울돌목은 여전히 조선 수군의 것이었습니다. 꿈속의 그 사람은 대체 무엇을 일러 주었을까요?
+해가 질 무렵, 물러난 쪽은 적이었습니다. 꿈속의 그 사람은 대체 무엇을 일러 주었을까요?
 
-(About 470 characters. If the voice runs past about 62 s at 1.2×, cut "그사이 조선 수군은 칠천량에서
-무너졌죠." first.)
+Changes from the first draft (fact accuracy, made before recording):
+- The hook names 이순신 ("그 전날 이순신은 장수들에게…") instead of "장수는": a named character from the first line.
+- "싸움 전날 밤, 그는 장수들을 불러 모았습니다" → "싸움 전날, …": the diary (9.15) does not say the speech was at
+  night; only the dream is "이날 밤". The hook says "그 전날" for the same reason.
+- "해가 질 무렵, 울돌목은 여전히 조선 수군의 것이었습니다" → "해가 질 무렵, 물러난 쪽은 적이었습니다": the Japanese
+  fleet withdrew, but Yi also left the strait that night (moved to 당사도), so "the strait was still ours" overstates it.
 
 ## Cast and look
 - **이순신**: red ink-blot (`INK_MAIN`, black neckerchief), plus a simple black topknot-and-headband
-  shape (상투 + 망건 line, sits behind the drop tip, no hat over the tip). From the prison scene on he
-  keeps one mark: a white mourning band on the arm (어머니), visible for the rest of the film.
+  shape (상투 + 망건 line, sits behind the drop tip, no hat over the tip). From his mother's death on he
+  keeps one mark: a white mourning sash across the chest (the noodle arms cannot carry a band), visible for the rest of the film.
 - **Captains**: white `INK_SIDE`, each with a small headband; one beige-grey captain who hangs back.
 - **The shadow**: Yi's fear, ink black with red outline and slit eyes. Huge in the prison/칠천량
   beats, shrinks at "죽고자 하면 살고", and vanishes at "울돌목은 여전히…".
@@ -79,37 +87,39 @@ the dream as the mystery.
   to `13` while the enemy tally rolls up to `130여`.
 - Night scenes stay on cream paper with flat moon rings (it is the 15th, a near-full moon).
 
-## Scene list (times are estimates; every cut is retimed to the voice word timings)
+## Scene list (as built; every cut comes from `cue()` on the word timings, `Myeongnyang.tsx`)
 
-| # | Time | Narration | Picture |
+| # | Time (s) | Narration | Picture |
 |---|---|---|---|
-| 1 | 0.0–0.7 | 내일이면 | **Fast intro cut 1**: push-in on a sea of beige-grey enemy sails filling the horizon at dawn. Whoosh. |
-| 2 | 0.7–1.4 | 죽을지도 모르는 싸움, | **Cut 2**: close-up of Yi's red face by lamplight, eyes wide, push-in. |
-| 3 | 1.4–2.0 | 그 전날 밤 | **Cut 3**: close-up of a brush touching a diary page, moon rings behind. Counter pops: 정유년 9월 15일 · 밤. |
-| 4 | 2.0–4.5 | 장수는 무슨 말을 했을까요? | Yi alone on a dark shore, small; InkDrop mascot peeks in from the corner, gulps. |
-| 5 | 4.5–8.0 | 천오백구십칠년 가을 … 열두 척뿐이었습니다 | Twelve little white 판옥선 in a row on the water; `배 12척` tally pops. Label "1597". |
-| 6 | 8.0–11.0 | 감옥에 갇혔다 풀려났고, 어머니마저 잃었습니다 | Prison bars slide across Yi; bars lift; a lone empty straw mat and a candle going out (suggested, never shown). The white arm band appears and stays. Shadow rises behind him. |
-| 7 | 11.0–13.5 | 칠천량에서 무너졌죠 | Map sheet: the south coast in beige-grey, red X at 칠천량; ship icons fall away. Label "칠천량". Impact + flash. |
-| 8 | 13.5–17.0 | 임금은 수군을 버리고 … 싸우라고 했지만 | A royal scroll unrolls; a red arrow sweeps ships off the sea onto land. |
-| 9 | 17.0–21.0 | "신에게는 아직 열두 척의 배가 있습니다." | Yi kneels, writing; hard cut to the paper: "十二" in big ink, then the Korean line in a red label. Slow push-in. Shadow flinches. |
-| 10 | 21.0–23.5 | 싸움 전날 밤, 그는 장수들을 불러 모았습니다 | Night, moon rings. Captains walk in one by one (footsteps); one beige-grey captain hangs back at the edge. |
-| 11 | 23.5–27.5 | "죽고자 하면 살고, 살고자 하면 죽는다." | Yi steps forward, fists; speed lines and a short white flash on "죽는다"; the shadow shrinks by half. Captains' brows rise. |
-| 12 | 27.5–31.0 | "한 사람이 길목을 지키면 천 명도…" | Map close-up: the narrow strait between 진도 and 해남 drawn as a bottleneck; one red dot holds the neck, a crowd of grey dots outside. |
-| 13 | 31.0–33.0 | 그 길목이 바로 울돌목이었습니다 | Side-on view of the strait: fast striped water racing past (parallax), roaring rumble. Label "울돌목 (명량)". |
-| 14 | 33.0–36.0 | 그날 밤 일기에는 꿈 이야기도 남았습니다 | Yi asleep in his tent, lamp low; the diary page glows in flat rings. |
-| 15 | 36.0–41.0 | 신령한 사람이 나타나 "이렇게 하면 크게 이기고, 이렇게 하면 진다" | The dream figure, an outline against moon rings; its hand points one way (red arrow, sparkle) then the other (grey arrow, gloom lines). Yi's eyes snap open. Heartbeat. |
-| 16 | 41.0–44.5 | 다음 날 아침, 백삼십여 척의 적선이 몰려왔습니다 | Counter flips to 9월 16일 · 아침. Grey sails pour across the horizon; the enemy tally rolls up to `130여`; our tally springs 12 → 13. InkDrop mascot gasps. |
-| 17 | 44.5–49.0 | (montage under the same line, ~1 s shots) | Yi's single red ship in front at the neck of the strait; cannon puffs as flat rings; the other ships hang back, then edge forward; the current turns (water stripes reverse). No sinking shown up close. |
-| 18 | 49.0–54.5 | 그리고 해가 질 무렵, 울돌목은 여전히 조선 수군의 것이었습니다 | Counter: 9월 16일 · 저녁. Sunset rings; the grey sails shrink away on the horizon; the red pennant still flying at the strait. The shadow is gone. |
-| 19 | 54.5–60.0 | 꿈속의 그 사람은 대체 무엇을 일러 주었을까요? | Back to the night tent: the dream figure's outline fades; end card **필사즉생** in big white letters with a wavy red underline drawing in; InkDrop cheers. Loops into the dawn sails of shot 1. |
+| 1 | 0.0–0.6 | 내일이면 | **Fast cut 1**: sea of grey enemy sails at dawn, push-in. Gong. |
+| 2 | 0.6–1.4 | 죽을지도 모르는 | **Fast cut 2**: Yi's face by lamplight, eyes wide, sweat, push-in. |
+| 3 | 1.4–2.1 | 싸움, 그 | **Fast cut 3**: brush writing on the diary under the moon. Counter: 정유년 9월 15일. |
+| 4 | 2.1–5.5 | 전날 이순신은 … 했을까요? | Yi alone on the shore at night; the InkDrop mascot pops in, shocked. |
+| 5 | 5.5–9.9 | 천오백구십칠년 가을 … 열두 척뿐 | Twelve 판옥선 pop in; labels "1597년 가을", tally "배 12척". |
+| 6 | 9.9–14.0 | 감옥에 갇혔다 풀려났고, 어머니마저 | Bars slide in and lift; a candle goes out by an empty mat; the white sash appears; the shadow (fear) grows. |
+| 7 | 14.0–17.2 | 칠천량에서 무너졌죠 | Map: red X at 칠천량, ship icons sink; flash. |
+| 8 | 17.2–20.1 | 임금은 수군을 버리고 … | Royal scroll ("어명", "수군을 버려라"); a red arrow sweeps the ships onto land. |
+| 9 | 20.1–22.3 | 이순신은 이렇게 답했습니다 | Yi kneels and writes at a low desk; the shadow looms behind. |
+| 10 | 22.3–25.4 | "신에게는 아직 열두 척…" | Close on the paper: 十二 brushed in four strokes; tag "아직 열두 척"; the shadow recoils. |
+| 11 | 25.4–28.7 | 싸움 전날, 장수들을 불러 모았습니다 | 우수영 camp, red banners; three captains walk in, a beige-grey one hangs back. Counter: 9월 15일. |
+| 12 | 28.7–31.9 | "죽고자 하면 살고…" | Yi steps forward, fists, shouting; speed lines + flash on "죽는다"; the shadow shrinks by half. |
+| 13 | 31.9–35.6 | "한 사람이 길목을…" | Map: 진도 and 해남, one red dot at the neck, grey dots pile up south of it. |
+| 14 | 35.6–38.8 | 그 길목이 바로 울돌목 | Side-on strait between cliffs, racing water, whirlpools. Label "울돌목 (명량)". |
+| 15 | 38.8–41.4 | 그날 밤 일기에는 꿈 이야기도 | Yi asleep in his tent, lamp glowing by the diary. Counter: 9월 15일 · 밤. |
+| 16 | 41.4–45.7 | 신령한 사람이 … 진다"고 | The faceless dream figure against moon rings points right (red arrow, sparkles), then left (grey arrow, gloom). |
+| 17 | 45.7–47.1 | 일러 주었다고요 | Close-up: Yi's eyes snap open. Heartbeat. |
+| 18 | 47.1–50.3 | 다음 날 아침, 백삼십여 척 | Counter: 9월 16일 · 아침. Grey fleet pours in; tallies "적 0 → 130여 척", "조선 12 → 13척"; mascot shocked. |
+| 19 | 50.3–52.1 | 그리고 해가 질 무렵 | Two quick cuts: Yi's red ship fires at the neck (flat puff rings); the other ships edge forward as the current turns. |
+| 20 | 52.1–54.4 | 물러난 쪽은 적이었습니다 | Counter: 9월 16일 · 저녁. Sunset; grey sails shrink away; the red pennant stays. No shadow any more. |
+| 21 | 54.4–60.0 | 꿈속의 그 사람은 … 일러 주었을까요? | The dream figure fades with a "?" tag, then end card **필사즉생** with the red underline; InkDrop cheers. |
 
 ## Must-haves check
 1. **Our own**: own research and angle (the night and the dream, not the battle count); own script, own
    ink-blot cast; nothing from the 2014 film or other channels.
 2. **One topic**: claimed in `channels/TOPICS.md` (역사 한 방울 + Inkredible, angle "the night before").
 3. **Mute test**: newsprint paper, ink-blot red hero, InkDrop mascot, red tags, top-left counter.
-4. **Fast intro**: three cuts under 1 s each in the first 2 s (sails, face, brush), all pushing in.
-5. **Hook as a question**: "…그 전날 밤 장수는 무슨 말을 했을까요?"
+4. **Fast intro**: three cuts in the first 2.1 s (0.6 s, 0.8 s, 0.7 s: sails, face, brush), all pushing in.
+5. **Hook as a question**: "…그 전날 이순신은 장수들에게 무슨 말을 했을까요?"
 
 ## Title and upload ideas (to confirm later)
 - 제목 후보: "명량 전날 밤, 이순신이 꾼 꿈" / "이순신이 싸움 전날 밤 남긴 말" / "열두 척으로 싸우기 전날 밤"
