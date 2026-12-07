@@ -11,7 +11,7 @@
   "drive": {
     "status": "error, will retry",
     "error": "Google sign-in error 400: Bad Request",
-    "at": "2026-12-07T15:55:11.662Z"
+    "at": "2026-12-07T15:56:52.814Z"
   },
   "upload": "waiting for channel"
 }
