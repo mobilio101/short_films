@@ -10,8 +10,8 @@
   "loudnessLUFS": -16.5,
   "drive": {
     "status": "error, will retry",
-    "error": "fetch failed",
-    "at": "2026-12-08T03:31:47.805Z"
+    "error": "Google sign-in error 400: Bad Request",
+    "at": "2026-12-08T03:35:28.537Z"
   },
   "upload": "waiting for channel"
 }
