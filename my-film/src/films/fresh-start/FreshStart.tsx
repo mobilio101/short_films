@@ -872,7 +872,7 @@ export const FreshStart: React.FC = () => {
 
       {/* sound, all made in code */}
       <Audio src={staticFile("sfx/roomtone.wav")} volume={0.12} loop />
-      <Sequence from={0} durationInFrames={262} layout="none"><Audio src={staticFile("sfx/fresh-start/fridge.wav")} volume={0.18} loop /></Sequence>
+      <Sequence durationInFrames={262} layout="none"><Audio src={staticFile("sfx/fresh-start/fridge.wav")} volume={0.18} loop /></Sequence>
       <Sequence from={228} durationInFrames={254} layout="none"><Audio src={staticFile("sfx/fresh-start/stream.wav")} volume={(fr) => interpolate(fr, [0, 30], [0, 0.22], { extrapolateRight: "clamp" })} loop /></Sequence>
       <Sequence from={1190} durationInFrames={300} layout="none"><Audio src={staticFile("sfx/fresh-start/stream.wav")} volume={(fr) => interpolate(fr, [0, 20], [0, 0.2], { extrapolateRight: "clamp" })} loop /></Sequence>
       <Sfx name="pop" at={3} len={10} vol={0.3} />
