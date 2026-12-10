@@ -1,4 +1,4 @@
-# Why the Sea Ends at 3 Miles (the cannon-shot rule): stills waiting for approval
+# Why the Sea Ends at 3 Miles (the cannon-shot rule): stills approved (10 Dec 2026), render order queued
 
 **Channel:** SMIRKMAN (rules in `SMIRKMAN.md`). **Language:** English. **Voice:** ElevenLabs Brian.
 **Length:** about 55–60 s. **Topic claimed in:** `channels/TOPICS.md` (`three-mile-limit`).
@@ -135,3 +135,10 @@ The session went straight on without waiting for "go" (approval rule, SESSIONS.m
 - **Must-haves:** 1 own research, angle and scenes; 2 claimed in TOPICS.md, YouTube re-checked; 3 mute
   test: Smirkman's face, shades gag, ink-outlined 3D sea/fort/ship; 4 three cuts under 1 s in the first
   2.3 s, all pushing in; 5 the hook is a question.
+
+## Upload info (stills approved by the user, 10 Dec 2026)
+- **Render order:** `queue/three-mile-limit.json` (copy of `upload.json`): composition `ThreeMileLimit`,
+  channel `smirkman`, 60 s (1791 frames = 59.7 s). The laptop robot renders it once 총괄 merges this branch.
+- **Title (50 chars):** What Happens If You Park Just Out of Cannon Range? (avoids "Who owns the ocean" and
+  "International waters"). Description, tags and privacy (private) in `upload.json`.
+- **Captions:** `captions.en.srt`.

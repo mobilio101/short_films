@@ -23,7 +23,7 @@ Update this when a film starts, changes stage or is published. Stages: 기획 �
 | 한걸음 | 월요일 말고, 오늘. | `src/films/fresh-start` | 기획 (주제 선택됨, 제작 세션 시작 전) | 아직 없음 |
 | Inkredible | The Pigeon That Wouldn't Quit (Cher Ami) | `src/films/cher-ami` | 제작 시작 | 아직 없음 |
 | 역사 한 방울 | 춤 전염병 (Dancing Plague, 한국어판 새 제작) | `src/films/dancing-plague-ko` | 제작 시작 | 아직 없음 |
-| SMIRKMAN | Why the Sea Ends at 3 Miles | `src/films/three-mile-limit` | 사진 승인 대기 (목소리·애니메이션·스틸 완료, 브랜치 film/three-mile-limit) | 아직 없음 |
+| SMIRKMAN | Why the Sea Ends at 3 Miles | `src/films/three-mile-limit` | 스틸 승인됨 (10 Dec), 렌더 대기 (업로드 정보 upload.json, 주문서 queue/three-mile-limit.json, 브랜치 film/three-mile-limit) | 아직 없음 |
 | 한걸음 | 월요일 말고, 오늘. (제작 시작) | `src/films/fresh-start` | 제작 시작 | 아직 없음 |
 
 ## Channels
