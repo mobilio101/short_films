@@ -1,7 +1,7 @@
 # 월요일 말고, 오늘. (한걸음)
 
 - Channel: 한걸음 (rules in `HANGEOLEUM.md`; format reference `src/films/when-where/`).
-- Folder `src/films/fresh-start`, branch `film/fresh-start`. Stage: 사진 승인 대기. Voice `public/voice/fresh-start/line1-10.mp3`,
+- Folder `src/films/fresh-start`, branch `film/fresh-start`. Stage: 렌더 대기 (stills approved by the user on 10 Dec 2026; upload info `upload.json`, render order `queue/fresh-start.json`). Voice `public/voice/fresh-start/line1-10.mp3`,
   word timings `words.ts`, animation `FreshStart.tsx` (composition `FreshStart`, 1650 frames, 55 s), captions
   `captions.ko.srt`, own sounds `make-sounds.py` -> `public/sfx/fresh-start/`, stills `stills.png` (approval at the stills, per the
   Approval rule in `SESSIONS.md`).
@@ -113,4 +113,4 @@ scrape, box slide, splash plop for the wrappers.
 
 ## Title and upload (draft)
 - On screen: **월요일 말고, 오늘.** Video title: "월요일 말고, 오늘. (다이어트 월요일부터 하는 이유)".
-- Upload info written after the stills are approved.
+- Upload info: `upload.json` (copied into `queue/fresh-start.json`).

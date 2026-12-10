@@ -1,0 +1,27 @@
+{
+  "film": "fresh-start",
+  "composition": "FreshStart",
+  "channel": "step",
+  "durationSeconds": 55,
+  "title": "월요일 말고, 오늘. (다이어트 월요일부터 하는 이유)",
+  "description": "치킨 한 조각에 \"이번 주는 망했어, 월요일부터 다시 하자\" 한 적 있죠?\n오늘의 한 걸음: 월요일까지 기다리지 말고, 오늘 밤 딱 10분만 걸어 보세요.\n\n미국 연구팀(Dai, Milkman, Riis)이 살펴봤더니, 구글 '다이어트' 검색은 한 주가 시작될 때 늘었고, 헬스장 방문과 목표 다짐도 새해, 새 달, 생일 같은 날 뒤에 늘었어요. 연구팀은 이런 날짜가 시간을 새 칸으로 나눠 줘서, 지난 실수를 지난 칸에 두고 새로 시작하기 쉬워진다고 봤어요. ('오늘 밤 선 긋기'와 '10분 걷기'는 연구 결과가 아니라 오늘 바로 해 볼 수 있는 작은 제안이에요.)\n\n출처: Dai, H., Milkman, K. L. & Riis, J. (2014), \"The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior\", Management Science 60(10):2563-2582, https://doi.org/10.1287/mnsc.2014.1901\n\n#자기계발 #동기부여 #쇼츠",
+  "tags": [
+    "자기계발",
+    "동기부여",
+    "습관",
+    "미루기",
+    "루틴",
+    "갓생",
+    "다이어트",
+    "월요일부터 다이어트",
+    "새 출발 효과",
+    "작심삼일",
+    "다이어트 동기부여"
+  ],
+  "category": "Howto & Style",
+  "language": "ko",
+  "madeForKids": false,
+  "captions": "my-film/src/films/fresh-start/captions.ko.srt",
+  "privacy": "private",
+  "publishAt": null
+}
