@@ -32,6 +32,7 @@ import { Mincemeat, MINCEMEAT_DURATION } from "./films/mincemeat/Mincemeat";
 import { WindowTax, WINDOW_TAX_DURATION } from "./films/window-tax/WindowTax";
 import { DancingPlague, DANCING_PLAGUE_DURATION } from "./films/dancing-plague/DancingPlague";
 import { Myeongnyang, MYEONGNYANG_DURATION } from "./films/myeongnyang/Myeongnyang";
+import { CherAmi, CHER_AMI_DURATION } from "./films/cher-ami/CherAmi";
 
 const common = { durationInFrames: TEST_DURATION, fps: FPS, width: W, height: H };
 
@@ -39,6 +40,7 @@ export const RemotionRoot: React.FC = () => {
   return (
     <>
       {/* New channel (3D world, 2D characters): SMIRKMAN, rules in SMIRKMAN.md */}
+      <Composition id="CherAmi" component={CherAmi} durationInFrames={CHER_AMI_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="WindowTax" component={WindowTax} durationInFrames={WINDOW_TAX_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="ThreeMileLimit" lazyComponent={() => import("./films/three-mile-limit/ThreeMileLimit")} durationInFrames={1791} fps={FPS} width={1080} height={1920} />
       <Composition id="AcousticKitty" component={AcousticKitty} durationInFrames={ACOUSTIC_KITTY_DURATION} fps={FPS} width={1080} height={1920} />
