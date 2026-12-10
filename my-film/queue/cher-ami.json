@@ -1,0 +1,28 @@
+{
+  "film": "cher-ami",
+  "composition": "CherAmi",
+  "channel": "inkredible",
+  "durationSeconds": 60,
+  "title": "One Pigeon, 17 Miles, and a Note: \"Stop It\"",
+  "description": "Did one wounded pigeon really save hundreds of trapped soldiers?\nIn October 1918, Major Charles Whittlesey and over 500 American soldiers of the \"Lost Battalion\" were trapped in a ravine in the Argonne Forest, and their own artillery began shelling them. With two pigeons left, Whittlesey sent the note: \"Our artillery is dropping a barrage directly on us. For heaven's sake stop it.\" The bird credited with it, Cher Ami, reportedly reached his loft 17 miles away, badly wounded. But the shelling had reportedly already stopped, and historians still argue whether he carried that note at all. Days later, 194 men walked out.\n\nSources: Wikipedia (\"Cher Ami\", \"Lost Battalion (World War I)\"); Smithsonian Magazine (2023); National Archives (Pieces of History, 2017); Britannica; F. A. Blazich Jr., \"Notre Cher Ami\", Journal of Military History (2021)\n\n#history #shorts #truestory",
+  "tags": [
+    "history",
+    "history shorts",
+    "true story",
+    "animated history",
+    "history facts",
+    "inkredible",
+    "cher ami",
+    "lost battalion",
+    "ww1",
+    "war pigeon",
+    "carrier pigeon"
+  ],
+  "category": "Education",
+  "language": "en",
+  "madeForKids": false,
+  "captions": "my-film/src/films/cher-ami/captions.en.srt",
+  "privacy": "private",
+  "publishAt": null,
+  "note": "Render order for the laptop robot (copy of src/films/cher-ami/upload.json)."
+}

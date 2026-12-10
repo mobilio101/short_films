@@ -3,7 +3,7 @@
 **Channel:** Inkredible (English, rules in `INKREDIBLE.md`). **Voice:** ElevenLabs Brian (`eleven_v3`).
 **Length:** 60 s (1800 frames). **Topic claimed in:** `channels/TOPICS.md` (`cher-ami`).
 **Folder:** `src/films/cher-ami/`. **Branch:** `film/cher-ami`. **Composition:** `CherAmi`.
-**Status:** STORY, voice, animation, sound mix (peak -1.2 dB), captions and stills done (10 Dec 2026); waiting for the user to approve the stills. Then: `upload.json` + `queue/cher-ami.json` in one push, and tell 총괄.
+**Status:** stills approved by the user (10 Dec 2026); render order `queue/cher-ami.json` pushed, waiting for 총괄 to merge.
 
 ## Angle (how we differ)
 The backlog angle: **the flight as a countdown**. A counter in the top left, `17 MILES`, ticks down while
@@ -21,7 +21,7 @@ Anyone", "The Pigeon Credited With Saving 194 Soldiers").
 - **"Cher Ami The Pigeon That Wouldn't Die" (HistoryRapid, 37K views) is too close to the backlog's working
   title "The Pigeon That Wouldn't Quit"**, so we do not use it.
 - Our title avoids "saved 194/200", "wouldn't die", "last pigeon" and "battalion":
-  **One Pigeon, 17 Miles, and a Note That Said "Stop It"** (51 characters).
+  **One Pigeon, 17 Miles, and a Note: "Stop It"** (44 characters; the channel rule is 50 or fewer).
 - What makes ours different: the countdown structure, our newsprint ink style and mascot, and ending on
   the open question instead of the legend.
 
@@ -120,3 +120,10 @@ Library: whoosh, impact, boom, pop, scribble, tick, shimmer, step, type, roomton
 1. Own research, script and scenes. 2. Claimed in TOPICS.md (Inkredible line). 3. Mute test: newsprint
 look, ink-drop characters, the red pigeon, the mascot. 4. Four cuts under 1 s in the first 2.7 s, all
 pushing in. 5. The hook is a question.
+
+## Upload info (stills approved by the user, 10 Dec 2026)
+- **Render order:** `queue/cher-ami.json` (copy of `upload.json`): composition `CherAmi`, channel `inkredible`,
+  60 s. The laptop robot renders it once 총괄 merges `film/cher-ami` into `main`.
+- **Title (44 chars):** One Pigeon, 17 Miles, and a Note: "Stop It". Description, tags and privacy (private) in `upload.json`;
+  the description keeps "reportedly" and the open question, like the script.
+- **Captions:** `captions.en.srt` (from the word timings). Mix peak -1.2 dB (audio-only check in the cloud).
