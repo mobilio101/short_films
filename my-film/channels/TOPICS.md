@@ -21,3 +21,6 @@ one line.
 | The Window Tax (England, 1696-1851, bricked-up windows) | SMIRKMAN | claimed, planning | `window-tax` |
 | 딱 5분만: why we procrastinate (Sirois & Pychyl 2013) | 한걸음 | claimed, planning | `five-minutes` |
 | Fresh start effect: why diets start on Monday (Dai, Milkman & Riis 2014), "월요일 말고, 오늘." | 한걸음 | claimed, planning | `fresh-start` |
+| The Pigeon That Wouldn't Quit (Cher Ami, 1918) | Inkredible | claimed, planning | `cher-ami` |
+| The Dancing Plague, Korean version (native Korean script, new film, uses KOREAN_STYLE.md) | 역사 한 방울 (shares the Dancing Plague line with Inkredible) | claimed, planning | `dancing-plague-ko` |
+| Why the Sea Ends at 3 Miles (the cannon-shot rule) | SMIRKMAN | claimed, planning | `three-mile-limit` |
