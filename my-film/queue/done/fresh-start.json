@@ -1,0 +1,17 @@
+{
+  "film": "fresh-start",
+  "composition": "FreshStart",
+  "channel": "step",
+  "title": "월요일 말고, 오늘. (다이어트 월요일부터 하는 이유)",
+  "renderedAt": "2026-12-10T16:58:05.932Z",
+  "file": "C:\\Claude\\short_films\\my-film\\out\\robot\\fresh-start.mp4",
+  "renderSeconds": 143,
+  "durationSeconds": 55.02,
+  "loudnessLUFS": -22.61,
+  "drive": {
+    "status": "error, will retry",
+    "error": "Google sign-in error 400: Bad Request",
+    "at": "2026-12-10T16:58:06.219Z"
+  },
+  "upload": "waiting for channel"
+}
