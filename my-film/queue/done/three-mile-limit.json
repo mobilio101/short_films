@@ -1,0 +1,17 @@
+{
+  "film": "three-mile-limit",
+  "composition": "ThreeMileLimit",
+  "channel": "smirkman",
+  "title": "What Happens If You Park Just Out of Cannon Range?",
+  "renderedAt": "2026-12-10T17:02:20.250Z",
+  "file": "C:\\Claude\\short_films\\my-film\\out\\robot\\three-mile-limit.mp4",
+  "renderSeconds": 241,
+  "durationSeconds": 59.71,
+  "loudnessLUFS": -17.47,
+  "drive": {
+    "status": "error, will retry",
+    "error": "Google sign-in error 400: Bad Request",
+    "at": "2026-12-10T17:02:20.524Z"
+  },
+  "upload": "waiting for channel"
+}
