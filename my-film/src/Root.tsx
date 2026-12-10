@@ -32,6 +32,7 @@ import { Mincemeat, MINCEMEAT_DURATION } from "./films/mincemeat/Mincemeat";
 import { WindowTax, WINDOW_TAX_DURATION } from "./films/window-tax/WindowTax";
 import { DancingPlague, DANCING_PLAGUE_DURATION } from "./films/dancing-plague/DancingPlague";
 import { Myeongnyang, MYEONGNYANG_DURATION } from "./films/myeongnyang/Myeongnyang";
+import { FreshStart, FRESH_START_DURATION } from "./films/fresh-start/FreshStart";
 
 const common = { durationInFrames: TEST_DURATION, fps: FPS, width: W, height: H };
 
@@ -53,6 +54,7 @@ export const RemotionRoot: React.FC = () => {
       {/* 한걸음: 10-second format test (HANGEOLEUM.md) */}
       <Composition id="Test-Hangeoleum" component={TestHangeoleum} durationInFrames={TEST_HANGEOLEUM_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="WhenWhere" component={WhenWhere} durationInFrames={WHEN_WHERE_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="FreshStart" component={FreshStart} durationInFrames={FRESH_START_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="FiveMinutes" component={FiveMinutes} durationInFrames={FIVE_MINUTES_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Test" component={TestFilm} {...common} />
       {/* Style experiments: same 10 seconds, five different looks */}
