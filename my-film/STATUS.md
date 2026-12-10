@@ -21,7 +21,7 @@ Update this when a film starts, changes stage or is published. Stages: 기획 �
 | SMIRKMAN | The Window Tax | `src/films/window-tax` | 스틸 승인됨 (6 Dec), 렌더 대기 (업로드 정보 upload.json, 주문서 queue/window-tax.json) | 아직 없음 |
 | 한걸음 | 딱 5분만. | `src/films/five-minutes` | 렌더 대기 (사진 승인됨, 업로드 정보 upload.json, 주문서 queue/five-minutes.json) | 아직 없음 |
 | Inkredible | The Pigeon That Wouldn't Quit (Cher Ami) | `src/films/cher-ami` | 렌더 대기 (스틸 승인됨 10 Dec, 주문서 queue/cher-ami.json) | 아직 없음 |
-| 역사 한 방울 | 춤 전염병 (Dancing Plague, 한국어판 새 제작) | `src/films/dancing-plague-ko` | 스틸 승인 대기 | 아직 없음 |
+| 역사 한 방울 | 춤 전염병 (Dancing Plague, 한국어판 새 제작) | `src/films/dancing-plague-ko` | 렌더 대기 (스틸 승인됨 10 Dec, 주문서 queue/dancing-plague-ko.json) | 아직 없음 |
 | SMIRKMAN | Why the Sea Ends at 3 Miles | `src/films/three-mile-limit` | 스틸 승인됨 (10 Dec), 렌더 대기 (주문서 queue/three-mile-limit.json) | 아직 없음 |
 | 한걸음 | 월요일 말고, 오늘. | `src/films/fresh-start` | 렌더 대기 (사진 승인됨 10 Dec, 주문서 queue/fresh-start.json) | 아직 없음 |
 
