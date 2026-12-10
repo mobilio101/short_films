@@ -43,6 +43,7 @@ the laptop robot renders it, copies it to Google Drive and uploads it as private
 full videos in the cloud and never write `queue/done/` or `queue/failed/` (only the robot does).**
 
 ## Rules for every session
+- Korean narration (역사 한 방울, 한걸음) follows `KOREAN_STYLE.md`: write natively in Korean, never word-for-word from English.
 - Always speak to the user in polite Korean (존댓말, 예: "~합니다", "~해요"), never casual speech (반말).
 - Work on your own branch (`film/<name>`, `plan/<channel>`, `auto/<topic>`), commit and push it. The
   총괄 (HQ) session merges finished work into `main`. Never rewrite `main`'s history.
