@@ -1,0 +1,17 @@
+{
+  "film": "dancing-plague-ko",
+  "composition": "DancingPlagueKo",
+  "channel": "drop",
+  "title": "의사의 처방은 '더 춰라'였다",
+  "renderedAt": "2026-12-10T17:07:02.764Z",
+  "file": "C:\\Claude\\short_films\\my-film\\out\\robot\\dancing-plague-ko.mp4",
+  "renderSeconds": 152,
+  "durationSeconds": 60.01,
+  "loudnessLUFS": -16.55,
+  "drive": {
+    "status": "error, will retry",
+    "error": "Google sign-in error 400: Bad Request",
+    "at": "2026-12-10T17:07:03.075Z"
+  },
+  "upload": "waiting for channel"
+}
