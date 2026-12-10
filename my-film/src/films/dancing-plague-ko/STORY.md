@@ -131,4 +131,6 @@ Changes before recording: first draft was 541 characters (1.26×, too fast); cut
 5. **Hook as a question**: "…의사들은 왜 "더 춰라"라고 했을까요?"
 
 ## Upload
-After the user approves the stills: `upload.json`, `captions.ko.srt`, render order `queue/dancing-plague-ko.json`.
+- Stills and script approved by the user (2026-12-10). Title (user's pick): **의사의 처방은 '더 춰라'였다**.
+- Upload info: `upload.json`; captions: `captions.ko.srt`; render order: `queue/dancing-plague-ko.json` (channel `drop`, language `ko`).
+- Full render happens on the laptop only.

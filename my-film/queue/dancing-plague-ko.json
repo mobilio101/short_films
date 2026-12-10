@@ -1,0 +1,28 @@
+{
+  "film": "dancing-plague-ko",
+  "composition": "DancingPlagueKo",
+  "channel": "drop",
+  "durationSeconds": 60,
+  "title": "의사의 처방은 '더 춰라'였다",
+  "description": "춤을 멈추지 못하는 사람들에게, 의사들은 왜 \"더 춰라\"라고 했을까요?\n1518년 여름, 지금의 프랑스 스트라스부르에서 트로페아 부인이 길에서 춤을 추기 시작했고, 며칠 만에 서른 명 넘게 따라 췄습니다. 시는 무대를 세우고 악사를 불렀다가, 춤을 금지했다가, 마지막엔 춤추던 사람들을 산 위 성 비투스 성지로 데려갔습니다. 춤은 9월에 멈췄지만, 왜 시작됐는지는 지금도 아무도 모릅니다.\n\n참고 자료: Wikipedia 'Dancing plague of 1518'; Britannica 'dancing plague of 1518'; National Geographic 'Dancing plague of 1518'; History.com 'What Was the Dancing Plague of 1518?'\n\n#역사 #쇼츠 #실화",
+  "tags": [
+    "역사",
+    "역사 쇼츠",
+    "실화",
+    "세계사",
+    "역사 이야기",
+    "역사 상식",
+    "역사 한 방울",
+    "춤 전염병",
+    "무도병",
+    "스트라스부르",
+    "1518년",
+    "원인 불명"
+  ],
+  "category": "Education",
+  "language": "ko",
+  "madeForKids": false,
+  "captions": "my-film/src/films/dancing-plague-ko/captions.ko.srt",
+  "privacy": "private",
+  "publishAt": null
+}
