@@ -53,6 +53,8 @@ full videos in the cloud and never write `queue/done/` or `queue/failed/` (only 
   If a film needs a shared change, ask 총괄 (or the user) first.
 - Never render full videos in the cloud (about 2 hours per Short). Render still frames to check the
   work; the laptop renders the video.
+  Command: `npm run still -- <CompositionId> <frame>` (in `my-film/`; saves `out/stills/<id>-<frame>.png`).
+  It uses the cloud Chromium that works through the proxy, so do not write your own browser wrapper.
 - Secrets: the ElevenLabs key is injected by the network proxy; never put keys in code or chat, never
   ask the user to paste one. Never bypass network or site blocks.
 - Never ask the user to edit files on the laptop.

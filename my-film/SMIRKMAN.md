@@ -114,8 +114,8 @@ Bright, modern and comic, never muted or vintage.
   (concurrency 4: 18 s, **8: 16.6 s, steadiest**, 12: 16–20 s, 16: 17.6 s; `--gl=vulkan` 17 s);
   laptop software rendering (`--gl=swangle`) 194 s; this cloud machine about **18 minutes**. So a
   60-second Short takes about 1–2 minutes on the laptop and about 2 hours in the cloud.
-- **So the workflow is:** build and check stills here in the cloud (`--gl=swangle
-  --browser-executable=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`, about 10 s per still),
+- **So the workflow is:** build and check stills here in the cloud with `npm run still -- <CompositionId> <frame>` (it adds
+  `--gl=swangle` and the cloud Chromium for you, about 5-20 s per still),
   commit and push, then the user renders the video on the laptop and shares it back (Google Drive).
   Render short cloud videos only when the laptop isn't available.
 - Never ask the user to edit project files on the laptop: local edits make `render.bat`'s `git pull`
