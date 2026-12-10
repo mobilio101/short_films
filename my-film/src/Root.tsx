@@ -40,6 +40,7 @@ export const RemotionRoot: React.FC = () => {
     <>
       {/* New channel (3D world, 2D characters): SMIRKMAN, rules in SMIRKMAN.md */}
       <Composition id="WindowTax" component={WindowTax} durationInFrames={WINDOW_TAX_DURATION} fps={FPS} width={1080} height={1920} />
+      <Composition id="ThreeMileLimit" lazyComponent={() => import("./films/three-mile-limit/ThreeMileLimit")} durationInFrames={1791} fps={FPS} width={1080} height={1920} />
       <Composition id="AcousticKitty" component={AcousticKitty} durationInFrames={ACOUSTIC_KITTY_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="DazzleShips" component={DazzleShips} durationInFrames={DAZZLE_DURATION} fps={FPS} width={1080} height={1920} />
       <Composition id="Myeongnyang" component={Myeongnyang} durationInFrames={MYEONGNYANG_DURATION} fps={FPS} width={1080} height={1920} />
